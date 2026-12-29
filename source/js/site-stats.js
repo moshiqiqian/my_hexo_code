@@ -16,8 +16,14 @@
       } catch {
         // 浏览器可能禁用本地存储。
       }
-      field.textContent = isCount(cached) ? cached + '（缓存）' : '暂不可用'
-      // 继续接收迟到的结果，不重试，避免重复计数。
+      if (isCount(cached)) {
+        field.title = '上次成功获取的数值'
+        field.textContent = cached
+      } else {
+        field.textContent = '暂不可用'
+      }
+      // 跳过本次回填，继续等待不蒜子返回实时数字。
+      observer.takeRecords()
     }, 6000)
 
     function saveCount () {
@@ -25,6 +31,7 @@
       if (!isCount(value)) return
       clearTimeout(timeout)
       observer.disconnect()
+      field.removeAttribute('title')
       try {
         localStorage.setItem(key, value)
       } catch {

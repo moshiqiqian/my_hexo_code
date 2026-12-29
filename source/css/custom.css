@@ -46,6 +46,18 @@
   box-shadow: var(--card-hover-shadow);
 }
 
+/* 网站信息：保留主题的弹性标签列，数字对齐右边缘 */
+#aside-content .card-webinfo .webinfo .webinfo-item > .item-name:first-child {
+  padding-right: 0.5em;
+  white-space: nowrap;
+}
+
+#aside-content .card-webinfo .webinfo-item > .item-count {
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
 /* 文章页、归档页、普通页面 */
 div#post,
 div#page,
