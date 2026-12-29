@@ -1,5 +1,6 @@
 ---
-layout: jmeter
+layout: post
+abbrlink: 5d781c8d
 title: JMeter压力测试实践
 date: 2026-09-16 16:16:28
 tags:

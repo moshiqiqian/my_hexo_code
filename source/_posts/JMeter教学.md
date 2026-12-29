@@ -1,5 +1,5 @@
 ---
-layout: jmeter
+layout: post
 title: JMeter教学
 date: 2026-09-16 16:14:50
 tags:
