@@ -1069,6 +1069,7 @@ inject:
     - <script defer src="https://unpkg.com/element-ui@2.15.6/lib/index.js"></script> # 引入ElementUI (f12)
     - <script defer src="/js/formal.js"></script> # 弹窗 
     - <script defer src="/js/console.js"></script> # 控制台特效
+    - <script async src="/js/site-stats.js"></script>
     - <script defer src="/js/swiper_fix.js"></script> # 解决swiper冲突问题
     
   
@@ -1099,7 +1100,7 @@ CDN:
     # artalk_css:
     # artalk_js:
     # blueimp_md5:
-    # busuanzi:
+    busuanzi: https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js
     # canvas_fluttering_ribbon:
     # canvas_nest:
     # canvas_ribbon:
