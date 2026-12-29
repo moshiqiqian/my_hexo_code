@@ -1070,6 +1070,7 @@ inject:
     - <script defer src="/js/formal.js"></script> # 弹窗 
     - <script defer src="/js/console.js"></script> # 控制台特效
     - <script async src="/js/site-stats.js"></script>
+    - <script defer src="/js/footer-year.js"></script>
     - <script defer src="/js/swiper_fix.js"></script> # 解决swiper冲突问题
     
   
